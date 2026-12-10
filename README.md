@@ -1,2 +1,2 @@
 # obento
-a cozy godot game where you run a little bento shop in a japanese train station, preparing  lunch boxes for passing commuters. unlock new ingredients, fulfill orders, and grow your shop one bento at a time
+obento is a bento making game where you create your own lunch boxes, stock them in a vending machine, and earn coins from customers to buy new ingredients and expand your collection
